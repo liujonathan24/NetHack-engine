@@ -268,4 +268,13 @@ knobs are opt-in overrides. Default variant `B1`. Engine tests green. Active
 research axis: observation-encoding comparison across ASCII / IMG / IMG_TTY /
 JSON / TOON, and continual-harness self-refinement.
 
+## License
+
+The code in this repository is under the [Apache License 2.0](LICENSE).
+[`NOTICE`](NOTICE) names the third-party parts.
+
+The NetHack fork in `third_party/NetHack` is a separate repository under the
+NetHack General Public License. `libnethack.so` and the game data built from
+it carry that license, and so does any image or package that ships them.
+
 *Author: Jonathan Liu.*
