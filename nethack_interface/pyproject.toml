@@ -3,6 +3,8 @@ name = "nethack-interface"
 version = "0.0.1"
 description = "Typed PySC2-style interface to NetHack over nethack_core."
 requires-python = ">=3.10,<3.14"
+authors = [{ name = "Jonathan Liu", email = "jl0796@princeton.edu" }]
+license = { text = "Apache-2.0" }
 dependencies = []
 
 [build-system]

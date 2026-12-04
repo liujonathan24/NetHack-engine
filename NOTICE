@@ -1,0 +1,23 @@
+NetHack-engine
+Copyright 2026 Jonathan Liu
+
+The code in this repository (nethack_core, nethack_interface, tools, deploy,
+tests and the build files) is licensed under the Apache License, Version 2.0.
+See LICENSE. This applies to every revision of the repository, including the
+revisions made before this file was added.
+
+Third-party code
+----------------
+
+third_party/NetHack is a git submodule, https://github.com/liujonathan24/NetHack.
+It is a modified copy of NLE 0.9.0 and NetHack 3.6.6, and it is not under the
+Apache License. It is distributed under the NetHack General Public License;
+see LICENSE in that repository.
+
+libnethack.so and the game data, which nethack_core/build_engine.sh builds
+from the submodule, are covered by the NetHack General Public License. So is
+any package or image that carries them: it must come with that license and
+with the source of the fork, or say where to get it.
+
+The submodule also carries deboost.context (MIT) and pybind11 (BSD 3-Clause)
+under src/third_party, each with its own LICENSE file.
