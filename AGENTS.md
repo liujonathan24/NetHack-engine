@@ -47,7 +47,7 @@ prime env status jonathanliu/nethack
 
 ## Skills/tools to know
 
-The user is Jonathan Lin (jl0796@princeton.edu), an RL residency at Prime
+The user is Jonathan Liu (jl0796@princeton.edu), an RL residency at Prime
 Intellect. The collaborator is Alex Zhang (Recursive Language Models, NetHack
 prior work). Project plan lives at:
 `/Users/Fritz/.claude/plans/wiggly-dreaming-bengio.md`

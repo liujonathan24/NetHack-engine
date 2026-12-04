@@ -1,6 +1,6 @@
 # NetHack as a Mature RL Training Environment
 
-**Author:** Jonathan Lin
+**Author:** Jonathan Liu
 **Reviewers:** Alex Zhang
 **Status:** First draft, for Monday discussion
 **Last updated:** May 2026
