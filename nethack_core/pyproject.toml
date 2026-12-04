@@ -4,7 +4,7 @@ version = "0.0.1"
 description = "Interface-agnostic training substrate for NetHack: seeding, observations, skills, curriculum, replay. Driven by the in-tree NetHack fork engine (no nle/minihack)."
 readme = "../README.md"
 requires-python = ">=3.10,<3.14"
-authors = [{ name = "Jonathan Lin", email = "jl0796@princeton.edu" }]
+authors = [{ name = "Jonathan Liu", email = "jl0796@princeton.edu" }]
 license = { text = "Apache-2.0" }
 
 dependencies = [
